@@ -1,0 +1,88 @@
+{
+  "projectType": "saas",
+  "projectName": "FreeCut",
+  "projectDescription": "Professional-grade browser-based video editor with multi-track editing, keyframe animations, and real-time preview.",
+  "theme": "palm",
+  "primaryColor": "#8B5CF6",
+  "lightColor": "#A78BFA",
+  "darkColor": "#7C3AED",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Get Started",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "browser-support"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Features",
+        "groups": [
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/timeline-editing",
+              "features/effects-animation",
+              "features/preview-playback",
+              "features/export-rendering",
+              "features/media-library"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Guides",
+        "groups": [
+          {
+            "group": "User Guides",
+            "pages": [
+              "guides/keyboard-shortcuts",
+              "guides/project-management",
+              "guides/advanced-workflows"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Development",
+        "groups": [
+          {
+            "group": "Contributing",
+            "pages": [
+              "development/architecture",
+              "development/tech-stack",
+              "development/setup",
+              "development/contributing"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Multi-track timeline with video, audio, text, image, and shape tracks",
+    "Keyframe animation with Bezier curve editor and easing functions",
+    "Real-time canvas preview with transform gizmo",
+    "In-browser WebCodecs rendering with multiple codec support (H.264, H.265, VP9, ProRes)",
+    "CSS filter effects, glitch effects, canvas effects, and transitions",
+    "OPFS and IndexedDB persistence with auto-save",
+    "Source monitor with mark in/out and insert/overwrite edits",
+    "Project bundle export/import as ZIP files"
+  ],
+  "publicApiSurface": [
+    "Timeline editing: trim, split, join, ripple delete, rate stretch",
+    "Effects: CSS filters (brightness, contrast, saturation, blur, hue rotate), glitch effects (RGB split, scanlines), canvas effects (halftone)",
+    "Transitions: fade, wipe, slide, 3D flip, clock wipe, iris",
+    "Export formats: MP4, MOV, WebM, MKV (video), MP3, AAC, WAV (audio)",
+    "Codecs: H.264, H.265, VP8, VP9, ProRes (proxy through 4444 XQ)",
+    "Media import: MP4, WebM, MOV, MKV (video), MP3, WAV, AAC, OGG, Opus (audio), JPG, PNG, GIF, WebP (image)",
+    "Keyboard shortcuts: play/pause (Space), split (Alt+C), join (J), delete (Delete), undo/redo (Ctrl+Z/Y)",
+    "Storage: IndexedDB persistence, OPFS proxy videos, project bundles"
+  ]
+}
